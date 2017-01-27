@@ -72,19 +72,29 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
+Kaikki liikenne tapahtuu ohjelman kautta, eikä papereita tarvitse lähettää toisille arvioijille yms.
 
+Opiskelija: lähettää omilla tunnuksillaan opinnäytetyönsä ohjelmaan. Näkee arviointiprosessin kulun ja lopputuloksen.
+
+Vertaisarvioija: saa linkin/koodin, jolla nähdä arvioitava opinnäytetyö. Kykenee arvioimaan opintotyön vain kerran.
+
+Epätoivoinen opiskelija: Pyrkii muokkaamaan arvosanaansa. Yrittää arvata muiden tunnukset, tai rikkoa ohjelman, jotta pääsisi itse muokkaamaan arvosanaansa muiden nimillä. Voidaan estää vaikkapa käyttämällä mobiiliautentikaattoria, tai sähköpostiautentikaattoria.
+
+Opettaja: Pystyy arvioimaan opiskelijan lähettämän työn ensimmäisena, ja vain kerran.
+
+Arvioija 1: Arvioi työn seuraavana, ja vain kerran.
+
+Arvioija 2: Arvioi työn seuraavana, ja vain kerran.
+
+Tilaaja: JAMK? Saa toimivan tuotteen, joka helpottaa arvioimista. Näkee opiskelijan lopullisen arvosanan.
+
+Ulkopuolinen: Pyrkii rikkomaan ohjelmaan huvin vuoksi, tai urkkii henkilötietoja. Jos ohjelma toimii verkossa, sen voisi laittaa toimimaan vaikka vain labranetin sisällä, jotta ulkopuoliset eivät pääse käsiksi ohjelmaan.
 
 ![](https://i.imgur.com/Cnpygjn.png)
 
 ## Asiakaspolku (Customer Journey)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opettaja heittää linkin opiskelijalle. Opiskelija pääsee linkin kautta arviointiohjelmaan. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja odottaa tuloksia. Opettaja saa ilmoituksen työn saapuessa ohjelmaan, arvioi sen ja lähettää sen eteenpäin ohjelman kautta. Opiskelija näkee opettajan antaman, huonon arvosanan ja hermostuu, hänestä tulee epätoivoinen opiskelija. Epätoivoinen opiskelija ottaa selville seuraavien arvioijien tunnukset, mutta ei kykene tekemään niillä mitään, koska päästäkseen muokkaamaan arvosanoja, hänen täytyisi todistaa olevansa arvioija koodilla, jonka arviojat saavat sähköpostiinsa/puhelimeensa. Vertaisarvioija sekä arvioijat 1 ja 2 arvioivat työn ja lähettävät sen eteenpäin. Ohjelma tarkastaa, onko se saanut kaikilta osapuolilta arvosanat, laskee loppuarvosanan ja lähettää sen sekä tilaajalle, että opiskelijalle.
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
