@@ -22,67 +22,45 @@ jaa-a
 * [Lähteet]()
 
 ## Johdatus
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan päättötyön arviointia. Tilaajalla on tällä hetkellä jo ainakin jollain tasolla toimiva sivu, ja sen pohjalta olisi tarkoitus lähteä suunnittelemaan sitä paremmaksi.
 
 
 ### Palvelukuvaus
 
-Palvelu on helppokäyttöinen ja turvallinen opintotyön arviointi-ohjelma. Ohjelman käyttöön osallistuu jokainen opintotyön arviointiin oleva osapuoli omalla vuorollaan. Olettaen, että ohjelmaa voidaan käyttää nettiselaimen kautta, oppilas ensin tunnistautuu sivulla, sitten lähettää opintotyönsä ohjelmaan, ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Myös arvioijien täytyy tunnistautua.
-
-### Vaatimusmäärittelytyön tilaaja
-
-JAMK(?)
-
-### Vaatimusmäärittelyn toimittaja
-
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Palvelu on helppokäyttöinen ja turvallinen opintotyön arviointi-ohjelma. Ohjelman käyttöön osallistuu jokainen opintotyön arviointiin oleva osapuoli omalla vuorollaan. Olettaen, että ohjelmaa voidaan käyttää nettiselaimen kautta, oppilas ensin tunnistautuu sivulla, sitten lähettää opintotyönsä ohjelmaan, ja lopulta antaa arvioijilleen tarvittavan linkin arviointisivulle. Myös arvioijien täytyy tunnistautua. Koko arviointiprosessi menee siis seuraavanlaisesti:
+1) Opiskelija palauttaa sivulle päättötyöehdotuksensa.
+2) Päättötyöehdotus ohjataan KV-vastaavalle.
+3) KV-vastaava joko hyväksyy tai hylkää ehdotuksen
+4) KV-vastaava ohjaa ehdotuksen 1. päättötyöohjaajalle
+5) Opiskelija sekä 1. päättötyöohjaaja saavat ilmoituksen asiasta sähköposteihinsa ja 1. ohjaaja auttaa opiskelijaa tekemään uusia, parempia versioita päättötyöstään
+6) 1. ohjaaja ohjaa päättötyön viimeisimmän version 2. ohjaajalle
+7) Opiskelija sekä 2. päättötyöohjaaja saavat ilmoituksen sähköposteihinsa ja 2. ohjaaja auttaa opiskelijaa viimeistelemään lopputyönsä
+8) Opiskelija voi lopulta palauttaa päättötyönsä lopullisen version
+9) Arviointikone lähettää linkin sisältävän sähköpostin jokaiselle arvioijalle
+10) Kaikki vastaukset saatuaan arviointikone laittaa tulokset eteenpäin
 
 ## Asiakastarina
 
-Opiskelija viimeistelee opintotyönsä, tunnistautuu opintotyön arviointisivulla ja lähettää opintotyönsä. Tämän jälkeen hän voi tarkastella arvostelun kulkua sivun kautta, tai odottaa, kunnes hän saa sähköpostissa ilmoituksen siitä, että hänen opintotyönsä on arvioitu.
+Opiskelija lähettää lopputyöehdotuksensa KV-vastaavalle ja odottaa sähköpostia. Saadessaan sähköpostia, opiskelija tekee työtä 1. -ja 2. ohjaajien kanssa ennen kuin hän palauttaa lopullisen versionsa lopputyöstään sivulle. Opiskelijan täytyy vain odottaa arvioinnin valmistumista, jonka jälkeen hän saa sähköpostiinsa tulokset.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija
+Vertaisarvioija
+KV-vastaava
+Ohjaaja 1
+Ohjaaja 2
+Ulkopuolinen
+Tilaaja
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Kaikki liikenne tapahtuu ohjelman kautta, eikä papereita tarvitse lähettää toisille arvioijille yms.
-
-Opiskelija: lähettää omilla tunnuksillaan opinnäytetyönsä ohjelmaan. Näkee arviointiprosessin kulun ja lopputuloksen.
-
-Vertaisarvioija: saa linkin/koodin, jolla nähdä arvioitava opinnäytetyö. Kykenee arvioimaan opintotyön vain kerran.
-
-Epätoivoinen opiskelija: Pyrkii muokkaamaan arvosanaansa. Yrittää arvata muiden tunnukset, tai rikkoa ohjelman, jotta pääsisi itse muokkaamaan arvosanaansa muiden nimillä. Voidaan estää vaikkapa käyttämällä mobiiliautentikaattoria, tai sähköpostiautentikaattoria.
-
-Opettaja: Pystyy arvioimaan opiskelijan lähettämän työn ensimmäisena, ja vain kerran.
-
-Arvioija 1: Arvioi työn seuraavana, ja vain kerran.
-
-Arvioija 2: Arvioi työn seuraavana, ja vain kerran.
-
-Tilaaja: JAMK? Saa toimivan tuotteen, joka helpottaa arvioimista. Näkee opiskelijan lopullisen arvosanan.
-
 Ulkopuolinen: Pyrkii rikkomaan ohjelmaan huvin vuoksi, tai urkkii henkilötietoja. Jos ohjelma toimii verkossa, sen voisi laittaa toimimaan vaikka vain labranetin sisällä, jotta ulkopuoliset eivät pääse käsiksi ohjelmaan.
 
-![](https://i.imgur.com/Cnpygjn.png)
+![](https://i.imgur.com/4G1MkjG.jpg)
 
 ## Asiakaspolku (Customer Journey)
 
-Opettaja heittää linkin opiskelijalle. Opiskelija pääsee linkin kautta arviointiohjelmaan. Opiskelija lähettää opinnäytetyönsä ohjelmaan ja odottaa tuloksia. Opettaja saa ilmoituksen työn saapuessa ohjelmaan, arvioi sen ja lähettää sen eteenpäin ohjelman kautta. Opiskelija näkee opettajan antaman, huonon arvosanan ja hermostuu, hänestä tulee epätoivoinen opiskelija. Epätoivoinen opiskelija ottaa selville seuraavien arvioijien tunnukset, mutta ei kykene tekemään niillä mitään, koska päästäkseen muokkaamaan arvosanoja, hänen täytyisi todistaa olevansa arvioija koodilla, jonka arviojat saavat sähköpostiinsa/puhelimeensa. Vertaisarvioija sekä arvioijat 1 ja 2 arvioivat työn ja lähettävät sen eteenpäin. Ohjelma tarkastaa, onko se saanut kaikilta osapuolilta arvosanat, laskee loppuarvosanan ja lähettää sen sekä tilaajalle, että opiskelijalle. Kaiken tämän aikaa, ulkopuolinen on pyrkinyt päästä ohjelmaan käsiksi, mutta ei ole pystynyt siihen autentikaattorien vuoksi.
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
