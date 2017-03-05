@@ -53,9 +53,31 @@ Ohjaaja 2
 Ulkopuolinen
 Tilaaja
 
+Olli Opiskelija
+![](https://images.cdn.yle.fi/image/upload/fl_keep_iptc,f_auto,fl_progressive/q_80/w_1080,h_1080,c_crop,x_420,y_0/w_300/v1456234454/17-4798856cc5fb550ea7.jpg)
+- Olli on 21-vuotias, nokkela tieto -ja viestintätekniikan opiskelija. Hän saa työnsä valmiiksi määräajassa eikä uusien asioiden opettelu ole hänelle hankalaa. Arviointiprosessi ei tuota hänelle minkäänlaisia hankaluuksia.
+
+Urpo Uninen
+![](https://img.clipartfest.com/020d061728be73a1d3034189e130ae4b_sleeping-student-clip-art-sleepy-student-clipart_250-197.jpeg)
+- Urpo on 23-vuotias, univaikeuksista kärsivä AMK-opiskelija. Hän saa lopputyönsä nipin napin valmiiksi ajallaan, mutta on melko laiska, eikä kovin usein jaksa vilkaista sähköpostiaan. Arviointiprosessi saattaa tuottaa Urpolle pieni hankaluuksia, mutta nekään eivät ole ylitsepääsemättömiä.
+
+Taavi Tollo
+![](https://i.imgur.com/hXgJ6Pc.png)
+- Taavi on 24-vuotias, välinpitämätön ja laiska opiskelija. Hän ei saa lopputyötään valmiiksi ajallaan, eikä osaa tai halua opetella uuden, vaikean arviointijärjestelmän käyttöä. Hän ei seuraa sähköpostiaan eikä häntä saa kiinni puhelimitse. Arviointiprosessi tulee takuuvarmasti tuottamaan Taaville ongelmia.
+
+Otto Ohjaaja
+- Otto on 35-vuotias ohjelmoinnin opettaja joka pyrkii parhaansa mukaan auttamaan opiskelijaa päättötyönsä viimeistelyssä. Toisaalta, hän on myös melko kiireinen oppilaitten myöhäisten tehtäväpalautusten vuoksi, joten häntä ei välttämättä saa aina heti kiinni. Otolle arviointiprosessi ei luultavasti tuota hankaluuksia.
+
+Kalle Koulutusvastaava
+- Kalle on 50-vuotias, kovasti töitä painava AMK-opettaja joka huitaisee hommat valmiiksi päivän aikana. Kallen tehtävä arviointiprosessissa ei ole sen kummoisempi, joten hän voi huoletta laittaa opiskelijan esittämän lopputyöehdotuksen/katastrofin eteenpäin ohjaajien murheenaiheiksi. Kalle on aina linjoilla, ja vastaa puheluihin sekä sähköpostiin miltei välittömästi.
+
+Ulkopuolinen
+![](http://www.koreaittimes.com/images/imagecache/large/hacker.jpg)
+Ulkopuolinen voi olla kuka tahansa. Hän voi olla joku tuntematon, koko arviointiprosessiin kuulumaton henkilö, tai vaikkapa epätoivoinen opiskelija joka yrittää vaikuttaa arvioinnin tuloksiin väkisin.
+Ulkopuolinen voi myös pyrkiä rikkomaan arviointitsydeemin huvin vuoksi tai henkilötietojen urkkimiseksi.
+
 ## Sidosryhmäkuva (Stakeholder map)
 
-Ulkopuolinen: Pyrkii rikkomaan ohjelmaan huvin vuoksi, tai urkkii henkilötietoja. Jos ohjelma toimii verkossa, sen voisi laittaa toimimaan vaikka vain labranetin sisällä, jotta ulkopuoliset eivät pääse käsiksi ohjelmaan.
 
 ![](https://i.imgur.com/4G1MkjG.jpg)
 
