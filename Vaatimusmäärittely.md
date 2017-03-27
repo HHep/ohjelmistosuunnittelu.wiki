@@ -194,9 +194,6 @@ https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgw
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
-
+NOTES:
+-Seuraavaksi testitapaukset ja linkit kuntoon
