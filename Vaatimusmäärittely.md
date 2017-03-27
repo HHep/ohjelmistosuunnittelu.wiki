@@ -167,10 +167,6 @@ Vertaisarvioija
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Muistutus](tähän linkki kohta) |  | |
@@ -188,13 +184,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | [Testitapaus3](tähän linkki kohta) | Uloskirjautuminen | Toiminnallisuus |
 | [Testitapaus4](tähän linkki kohta) | Raportin uppaaminen järjestelmään | Toiminnallisuus |
 | [Testitapaus5](tähän linkki kohta) | Ruuhkanhallinta | Suorituskyky | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
 
