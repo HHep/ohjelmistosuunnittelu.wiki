@@ -99,6 +99,9 @@ Ohjaaja 2
 Vertaisarvioija
 ![](https://i.imgur.com/bDIZ3Cb.jpg)
 
+## Touchpoint
+
+![](https://i.imgur.com/i3saRDy.jpg)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
@@ -127,49 +130,54 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
--TV001 Arviointijärjestelmän tulee luoda profiili jokaiselle käyttäjälle (riippuen siitä, onko opiskelija vai arvioija)
--TV002 Järjestelmän tulee pystyä automaattisesti luomaan linkkejä sisältäviä sähköposteja
--TV003 Järjestelmän tulee pystyä pysymään oikeassa järjestyksessä
--TV004 Opiskelijan syöttämien tietojen tulee näkyä kaikille arviointiprosessiin kuuluville
--TV005 Opiskelijan tulee syöttää myös vertaisarvioijana toimivan ystävänsä tiedot ennen ehdotuksen lähettämistä
--TV006 Poikkeustapauksissa, joissa arvioija ei kykene arvioimaan työtä, tulee palveluun pystyä määrittämään uusi arvioija
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| TV001 | Arviointijärjestelmän tulee luoda profiili jokaiselle käyttäjälle | 
+| TV002 | Järjestelmän tulee pystyä automaattisesti luomaan linkkejä sisältäviä sähköposteja |
+| TV003 | Järjestelmän tulee pystyä pysymään oikeassa järjestyksessä |
+| TV004 | Opiskelijan syöttämien tietojen tulee näkyä kaikille arviointiprosessiin kuuluville |
+| TV005 | Opiskelijan tulee syöttää myös vertaisarvioijana toimivan ystävänsä tiedot ennen ehdotuksen lähettämistä |
+| TV006 | Poikkeustapauksissa, joissa arvioija ei kykene arvioimaan työtä, tulee palveluun pystyä määrittämään uusi arvioija | 
+| TV007 | Arviointijärjestelmän tulee pystyä erottamaan opiskelija sekä arvioija toisistaan |
+| TV008 | Opinnäytetyön pitää olla luettavissa mahdollisimman monen selaimen kautta |
+| TV009 | Arviointijärjestelmän tulee ilmoittaa jos tarkastuksessa kestää liian kauan aikaa |
+| TV010 | Arvioitava työ tulee pystyä poistamaan ja korvaamaan |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-ETV001 Sähköpostiosoitteet yms. henkilötiedot tulee salata jollain tavalla ulkopuolisilta
-ETV002 Selainyhteensopivuus
-ETV003 Järjestelmän tulee ilmoittaa muokatuista tiedoista, esimerkiksi jonkun arvioijan muutoksesta
-ETV004 Salainen yhteys
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| ETV001 | Sähköpostiosoitteet yms. henkilötiedot tulee salata jollain tavalla ulkopuolisilta | 
+| ETV002 | Järjestelmän tulee ilmoittaa muokatuista tiedoista, esimerkiksi jonkun arvioijan muutoksesta |
+| ETV003 | Salainen yhteys |
+| ETV004 | Arviointijärjestelmällä tulee olla pääsy JAMKin tietokantaan ja sitä kautta opiskelijoiden tietoihin |
+| ETV005 | Sovelluksen tulee ilmoittaa muokatuista raporteista, uusista kommenteista yms. |
+
 
 ### Suorituskyky? (Performance)
 
+| Id | Vaatimuksen kuvaus | Kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| SK001 | Ruuhkanhallinta, anti-DOS | Suorituskyky | HHep |
+| SK002 | Kevyt sivurakenne, sivuanimaatiot yms. pois | Suorituskyky | HHep |
 
 ### Luotettavuus?
 
-
+| Id | Vaatimuksen kuvaus | Kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| LU001 | Varmuuskopiot | Luotettavuus | HHep |
 
 ### Tietoturva?
 
-
-### Käytettävyys
-
+| Id | Vaatimuksen kuvaus | Kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| TT001 | Salattu yhteys | Tietoturva | HHep |
+| TT002 | 2-vaiheinen todennus | Tietoturva | HHep |
+| TT003 | Käyttäjätietojen muokkaus onnistuu vain JAMKin sisäverkossa | Tietoturva | HHep |
 
 
 ## Palvelu MockUp-prototyyppi
-
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
@@ -189,43 +197,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
