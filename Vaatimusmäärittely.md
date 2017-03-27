@@ -162,7 +162,7 @@ Vertaisarvioija
 
 ## Palvelu MockUp-prototyyppi
 
-![](https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgwRTZUT2FwSFFPbA==)
+https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgwRTZUT2FwSFFPbA==
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
