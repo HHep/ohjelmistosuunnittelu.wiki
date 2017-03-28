@@ -164,21 +164,20 @@ https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgw
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Muistutus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Muistutus) | | |
-| [Arviointi](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Profiilin-luonti) | | |
-| [1. tarkastus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/1.-tarkastus) | | |
-
+| [Muistutus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Muistutus) |
+| [Arviointi](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Profiilin-luonti) |
+| [1. tarkastus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/1.-tarkastus) |
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| [Testitapaus1](tähän linkki kohta) | Sisäänkirjautuminen | Toiminnallisuus |
-| [Testitapaus2](tähän linkki kohta) | Selainyhteensopivuus | Ei-toiminnallinen |
-| [Testitapaus3](tähän linkki kohta) | Uloskirjautuminen | Toiminnallisuus |
-| [Testitapaus4](tähän linkki kohta) | Raportin uppaaminen järjestelmään | Toiminnallisuus |
-| [Testitapaus5](tähän linkki kohta) | Ruuhkanhallinta | Suorituskyky | 
+| [Testitapaus1](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Testitapaus-1) | Sisäänkirjautuminen | Toiminnallisuus |
+| [Testitapaus2](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Testitapaus-2) | Ruuhkanhallinta | Suorituskyky |
+| [Testitapaus3](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Testitapaus-3) | Selainyhteensopivuus | Toiminnallisuus |
+| [Testitapaus4](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Testitapaus-4) | Opinnäytetyön upottaminen järjestelmään | Toiminnallisuus |
+| [Testitapaus5](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Testitapaus-5) | Opinnäytetyön poisto järjestelmästä | Toiminnallisuus | 
 
 
 
@@ -189,6 +188,3 @@ https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgw
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-
-NOTES:
--Seuraavaksi testitapaukset ja linkit kuntoon
