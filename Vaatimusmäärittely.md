@@ -164,9 +164,9 @@ https://www.fluidui.com/editor/live/livePreview/cF9zT2xQS3dtb3BpSzJPQ0xVSExtMlgw
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Muistutus](tähän linkki kohta) |  | |
-| [Arviointi](tähän linkki kohta) |  | |
-| [1. tarkastus](tähän linkki kohta) |  | |
+| [Muistutus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Muistutus) | | |
+| [Arviointi](https://github.com/HHep/ohjelmistosuunnittelu/wiki/Profiilin-luonti) | | |
+| [1. tarkastus](https://github.com/HHep/ohjelmistosuunnittelu/wiki/1.-tarkastus) | | |
 
 # Testauksen vaatimukset (Testing requirements)
 
