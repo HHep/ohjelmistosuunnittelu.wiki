@@ -4,18 +4,18 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät ja profiilikuvaukset)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
+* [Asiakaspolku](#asiakaspolku)
+* [Yleinen käyttötapaus](#yleinen käyttötapaus)
+* [Yleiset toiminnalliset vaatimukset](#yleiset toiminnalliset vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#yleiset ei-toiminnalliset vaatimukset)
+* [Palvelu MockUp](#palvelu MockUp)
+* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
+* [Julkaisun suunnitelma](#julkaisun suunnitelma)
+* [Palvelun/ohjelmiston arkkitehtuuri](#alvelun/ohjelmiston arkkitehtuuri)
+* [Testaus ja laadunvarmistus](#testaus ja laadunvarmistus)
+* [Lähteet](#lähteet)
 
 ## Johdatus
 Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan päättötyön arviointia. Tilaajalla on tällä hetkellä jo ainakin jollain tasolla toimiva sivu, ja sen pohjalta olisi tarkoitus lähteä suunnittelemaan sitä paremmaksi.
