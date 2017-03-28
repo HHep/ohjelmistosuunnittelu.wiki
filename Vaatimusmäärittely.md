@@ -5,17 +5,17 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva](#sidosryhmäkuva)
-* [Asiakaspolku](#asiakaspolku)
-* [Yleinen käyttötapaus](#yleinen-käyttötapaus)
-* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset-vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset](#yleiset-ei-toiminnalliset-vaatimukset)
-* [Palvelu MockUp](#palvelu-MockUp)
-* [Tärkeimmät ominaisuudet](#tärkeimmät-ominaisuudet)
+* [Sidosryhmäkuva](#sidosryhmäkuva-stakeholder-map)
+* [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](#yleiset-käyttötapaukset-general-use-cases)
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](#palvelun-ohjelmiston-arkkitehtuuri)
-* [Testaus ja laadunvarmistus](#testaus-ja-laadunvarmistus)
-* [Lähteet](#lähteet)
+* [Testaus ja laadunvarmistus](#testauksen-vaatimukset-testing-requirements)
+* [Lähteet](#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
 Tarkoituksena on suunnitella tilaajalle ohjelmisto, joka helpottaa opiskelijan päättötyön arviointia. Tilaajalla on tällä hetkellä jo ainakin jollain tasolla toimiva sivu, ja sen pohjalta olisi tarkoitus lähteä suunnittelemaan sitä paremmaksi.
