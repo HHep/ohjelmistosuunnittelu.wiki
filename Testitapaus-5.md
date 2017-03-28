@@ -1,4 +1,4 @@
-# Opinnäytetyön upottaminen järjestelmään
+# Opinnäytetyön poisto järjestelmästä
 ## Testitapaus ID: TT005
 - Testitapauksen suunnittelija: HHep
 - Testitapauksen hyväksyjä: HHep
